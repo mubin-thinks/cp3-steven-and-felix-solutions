@@ -1,5 +1,5 @@
 // The solution below is not verified with the UVa online
-// judge.
+// judge due to issues in submitting the solution.
 //         And therefore it may not be correct. Thanks for
 // understanding.
 
