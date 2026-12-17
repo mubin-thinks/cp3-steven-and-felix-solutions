@@ -1,5 +1,7 @@
-// this solution is not verified by the UVA judge due to
-// issues in submitting the solution.
+// The solution below is not verified with the UVa online
+// judge.
+//         And therefore it may not be correct. Thanks for
+// understanding.
 
 #include <cstdio>
 #include <string>
